@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "my-app",
+			"path": "."
+		},
+		{
+			"name": "components",
+			"path": "../shope_bagus/components"
+		}
+	],
+	"settings": {}
+}
